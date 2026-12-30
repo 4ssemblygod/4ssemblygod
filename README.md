@@ -38,22 +38,22 @@
 
 📈 GitHub Metrics
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=4ssemblygod&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true" alt="stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=4ssemblygod&layout=compact&theme=tokyonight" alt="langs" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=csharpgod&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true" alt="stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=csharpgod&layout=compact&theme=tokyonight" alt="langs" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=4ssemblygod&theme=tokyonight" alt="streak" width="98%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=csharpgod&theme=tokyonight" alt="streak" width="98%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=4ssemblygod&theme=tokyonight&bg_color=1a1b26&hide_border=true" width="98%" alt="graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=csharpgod&theme=tokyonight&bg_color=1a1b26&hide_border=true" width="98%" alt="graph" />
 </p>
 
 🔥 Featured Projects
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=4ssemblygod&repo=4ssemblygod&theme=tokyonight" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=4ssemblygod&repo=reversing-notes&theme=tokyonight" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=csharpgod&repo=csharpgod&theme=tokyonight" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=csharpgod&repo=reversing-notes&theme=tokyonight" width="48%" />
 </p>
 
 💬 Contact
@@ -64,5 +64,5 @@
 </p>
 
 <p align="right">
-  <img src="https://komarev.com/ghpvc/?username=4ssemblygod&color=9400D3&style=flat-square" alt="visitors" />
+  <img src="https://komarev.com/ghpvc/?username=csharpgod&color=9400D3&style=flat-square" alt="visitors" />
 </p>
